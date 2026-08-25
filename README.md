@@ -5,7 +5,7 @@
 > **macOS disk cleaner** — scan, inspect, and delete heavy folders across all your volumes.  
 > **Limpiador de disco para macOS** — escanea, inspecciona y elimina carpetas pesadas en todos tus volúmenes.
 
-[Download CS Disk Cleaner](./CS%20Disk%20Cleaner.app/)
+[Download CS Disk Cleaner](https://github.com/crisshido/cs-disk-cleaner/releases/download/v.1.0.0/CS-Disk-Cleaner-1.0.0.pkg)
 
 [![GitHub release](https://img.shields.io/github/v/release/crisshido/cs-disk-cleaner?label=version)](https://github.com/crisshido/cs-disk-cleaner/releases)
 [![Platform](https://img.shields.io/badge/platform-macOS%2013%2B-lightgrey)](https://github.com/crisshido/cs-disk-cleaner)
@@ -14,7 +14,7 @@
 
 ---
 
-## 🇺🇸 English
+## Translation: English
 
 ### What is it?
 
@@ -39,11 +39,20 @@ CS Disk Cleaner is a native macOS SwiftUI app that helps you find and remove the
 | macOS | 13.0 Ventura or later |
 | Architecture | Apple Silicon (arm64) |
 
-### Download
+### Download & Install
 
-Download the latest release from the [Releases page](https://github.com/crisshido/cs-disk-cleaner).
+1. Download `CS-Disk-Cleaner-**.pkg` from the [Releases page](https://github.com/crisshido/cs-disk-cleaner/releases/).
+2. Double-click the `.pkg` file to open the installer wizard.
+3. **Allow the installer to run:**
+   - macOS will show a warning because the app is not notarized by Apple.
+   - Open **System Settings → Privacy & Security**.
+   - Make sure **"App Store and identified developers"** is selected under "Allow applications downloaded from".
+   - Scroll down and click **Open Anyway** next to the CS Disk Cleaner message.
+   - Confirm by clicking **Open** in the dialog that appears.
+4. Follow the installer steps — the app is placed in `/Applications` automatically.
+5. Open **CS Disk Cleaner** from Launchpad or `/Applications`.
 
-> **Note:** On first launch macOS may show a security warning because the binary is not notarized. Go to **System Settings → Privacy & Security** and click **Open Anyway**.
+> **Note:** These steps are only required once. After the first approval, the app opens normally like any other application.
 
 ### Disk access permissions
 
@@ -61,7 +70,7 @@ If CS Disk Cleaner saved you some space (and some time), consider buying me a co
 
 ---
 
-## 🇲🇽 Español
+## Traducción: Español
 
 ### ¿Qué es?
 
@@ -86,11 +95,20 @@ CS Disk Cleaner es una aplicación nativa para macOS construida con SwiftUI que 
 | macOS | 13.0 Ventura o posterior |
 | Arquitectura | Apple Silicon (arm64) |
 
-### Descarga
+### Descarga e instalación
 
-Descarga la última versión desde la [página de Releases](https://github.com/crisshido/cs-disk-cleaner).
+1. Descarga `CS-Disk-Cleaner-**.pkg` desde la [página de Releases](https://github.com/crisshido/cs-disk-cleaner/releases).
+2. Haz doble clic en el `.pkg` para abrir el asistente de instalación.
+3. **Permite que el instalador se ejecute:**
+   - macOS mostrará una advertencia porque la app no está notarizada por Apple.
+   - Abre **Configuración del sistema → Privacidad y seguridad**.
+   - Asegúrate de tener seleccionada la opción **"App Store y desarrolladores identificados"** en el apartado "Permitir aplicaciones descargadas de".
+   - Desplázate hacia abajo y haz clic en **Abrir de todas formas** junto al mensaje de CS Disk Cleaner.
+   - Confirma haciendo clic en **Abrir** en el diálogo que aparece.
+4. Sigue los pasos del instalador — la app se coloca en `/Applications` automáticamente.
+5. Abre **CS Disk Cleaner** desde el Launchpad o desde `/Applications`.
 
-> **Nota:** En el primer inicio, macOS puede mostrar una advertencia de seguridad porque el binario no está notarizado. Ve a **Configuración del sistema → Privacidad y seguridad** y haz clic en **Abrir de todas formas**.
+> **Nota:** Estos pasos solo son necesarios una vez. Después de la primera aprobación, la app se abre normalmente como cualquier otra aplicación.
 
 ### Permisos de acceso al disco
 
