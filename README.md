@@ -41,7 +41,7 @@ CS Disk Cleaner is a native macOS SwiftUI app that helps you find and remove the
 
 ### Download & Install
 
-1. Download `CS-Disk-Cleaner-**.pkg` from the [Releases page](https://github.com/crisshido/cs-disk-cleaner/releases/).
+1. Download `CS-Disk-Cleaner-**.pkg` from the [Releases page](https://github.com/crisshido/cs-disk-cleaner/releases/download/v.1.0.0/CS-Disk-Cleaner-1.0.0.pkg).
 2. Double-click the `.pkg` file to open the installer wizard.
 3. **Allow the installer to run:**
    - macOS will show a warning because the app is not notarized by Apple.
@@ -97,7 +97,7 @@ CS Disk Cleaner es una aplicación nativa para macOS construida con SwiftUI que 
 
 ### Descarga e instalación
 
-1. Descarga `CS-Disk-Cleaner-**.pkg` desde la [página de Releases](https://github.com/crisshido/cs-disk-cleaner/releases).
+1. Descarga `CS-Disk-Cleaner-**.pkg` desde la [página de Releases](https://github.com/crisshido/cs-disk-cleaner/releases/download/v.1.0.0/CS-Disk-Cleaner-1.0.0.pkg).
 2. Haz doble clic en el `.pkg` para abrir el asistente de instalación.
 3. **Permite que el instalador se ejecute:**
    - macOS mostrará una advertencia porque la app no está notarizada por Apple.
