@@ -18,14 +18,14 @@
 
 ### What is it?
 
-CS Disk Cleaner is a native macOS SwiftUI app that helps you find and remove the folders eating up your disk space — caches, Xcode derived data, node_modules, Docker layers, simulator images, and more. It scans your internal disk and any mounted external volumes, groups results by volume, and lets you delete selected folders permanently.
+CS Disk Cleaner is a macOS app that helps you find and remove the folders eating up your disk space — caches, Xcode derived data, node_modules, Docker layers, simulator images, and more. It scans your internal disk and any mounted external volumes, groups results by volume, and lets you delete selected folders permanently.
 
 ### Features
 
 - **Multi-volume scan** — scans your home directory and all mounted volumes under `/Volumes`
 - **Expandable folder tree** — drill down into any folder to inspect sub-folders before deleting
 - **Open in Finder** — reveal any folder in Finder with one click
-- **Smart icons** — folders are categorised (Development, Library, User) with context-aware icons
+- **Smart icons** — folders are categorized (Development, Library, User) with context-aware icons
 - **Multi-select deletion** — select any combination of folders across volumes and delete them in one go, with a confirmation dialog showing exactly what will be removed and how much space will be freed
 - **Stop scan** — cancel a running scan at any time; partial results are preserved
 - **Light / Dark / Auto theme** — follows the system or lets you override
@@ -74,7 +74,7 @@ If CS Disk Cleaner saved you some space (and some time), consider buying me a co
 
 ### ¿Qué es?
 
-CS Disk Cleaner es una aplicación nativa para macOS construida con SwiftUI que te ayuda a encontrar y eliminar las carpetas que están ocupando espacio en tu disco — cachés, datos derivados de Xcode, node_modules, capas de Docker, imágenes de simuladores, y más. Escanea tu disco interno y cualquier volumen externo montado, agrupa los resultados por volumen y te permite eliminar las carpetas seleccionadas de forma permanente.
+CS Disk Cleaner es una aplicación para macOS que te ayuda a encontrar y eliminar las carpetas que están ocupando espacio en tu disco — cachés, datos derivados de Xcode, node_modules, capas de Docker, imágenes de simuladores, y más. Escanea tu disco interno y cualquier volumen externo montado, agrupa los resultados por volumen y te permite eliminar las carpetas seleccionadas de forma permanente.
 
 ### Características
 
